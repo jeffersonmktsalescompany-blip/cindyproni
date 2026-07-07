@@ -262,7 +262,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .apply-modal__backdrop{position:absolute;inset:0;background:rgba(28,20,13,.5);
     backdrop-filter:blur(9px) saturate(120%);-webkit-backdrop-filter:blur(9px) saturate(120%);
     animation:apFade .28s ease both}
-  .apply-modal__card{position:relative;z-index:1;width:100%;max-width:480px;max-height:92vh;
+  .apply-modal__card{position:relative;z-index:1;width:100%;max-width:760px;max-height:92vh;
     overflow-y:auto;background:var(--cream);border-radius:22px;
     box-shadow:0 40px 90px rgba(0,0,0,.55);border:1px solid rgba(224,188,140,.45);
     padding:34px 28px 30px;animation:apPop .3s cubic-bezier(.2,.85,.25,1) both}
@@ -712,7 +712,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <!-- ▼▼ BLOCO: COOKIES (LGPD) · banner de consentimento — NÃO remover (compliance) ▼▼ -->
 <style>
-  .cc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:130;max-width:920px;margin:0 auto;
+  .cc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:100;max-width:920px;margin:0 auto;
     background:var(--cream);border:1px solid rgba(224,188,140,.5);border-radius:16px;
     box-shadow:0 20px 60px rgba(20,14,9,.35);padding:20px 22px;display:flex;gap:18px;
     align-items:center;flex-wrap:wrap;justify-content:space-between;font-family:'Montserrat',sans-serif}
@@ -790,7 +790,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   function save(a,m){ try{ localStorage.setItem(KEY, JSON.stringify({a:!!a,m:!!m,t:Date.now()})); }catch(e){} apply(a,m); banner.hidden=true; modal.hidden=true; }
   function openModal(){ var s=stored(); document.getElementById('ccAnalytics').checked = s? !!s.a : true; document.getElementById('ccMarketing').checked = s? !!s.m : true; modal.hidden=false; }
   var s=stored();
-  if(s){ apply(!!s.a, !!s.m); } else { banner.hidden=false; }
+  if(s){ apply(!!s.a, !!s.m); }
+  else {
+    // aparece sozinho com delay (ou no 1º scroll) — não some/atrapalha o clique nos botões
+    var shown=false;
+    function showBanner(){ if(shown||stored()) return; shown=true; banner.hidden=false; }
+    setTimeout(showBanner, 3000);
+    window.addEventListener('scroll', showBanner, {once:true, passive:true});
+  }
   document.addEventListener('click', function(e){
     var t=e.target.closest('[data-cc]'); if(!t) return;
     if(t.tagName==='A') e.preventDefault();
