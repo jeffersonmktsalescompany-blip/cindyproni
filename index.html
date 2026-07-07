@@ -6,10 +6,11 @@
 
 <!-- ══════════════════════════════════════════════════════════════════════
      ✅ CHECKLIST ANTES DE PUBLICAR (troque estes placeholders):
-        [ ] SEU_FORM_ID   → ID do formulário do GHL (no popup, fim do HTML)
+        [x] Formulário do GHL → JÁ PLUGADO (survey PvoQzcvbNuTDBmexf3Ja)
         [ ] GTM-XXXXXXX   → ID do Google Tag Manager (aqui no <head> + noscript)
         [ ] CNPJ / Razão social e Endereço → no rodapé
         [ ] Data da turma "13 a 18 de julho" → se mudar
+     📄 Como editar/remover cada bloco: veja GUIA-EDICAO.md (mapa de linhas)
      ══════════════════════════════════════════════════════════════════════ -->
 
 <!-- ══════════════════════════════════════════════════════════════════════
@@ -22,6 +23,17 @@
 
      Se NÃO for usar GTM, descomente os itens 2, 3 e 4 e preencha os IDs.
    ══════════════════════════════════════════════════════════════════════ -->
+
+<!-- 0) CONSENT MODE v2 — rastreamento NEGADO por padrão até o usuário aceitar (LGPD).
+        Precisa vir ANTES do GTM. O banner de cookies (fim do HTML) libera no aceite. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{
+    ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied',
+    analytics_storage:'denied', wait_for_update:500
+  });
+</script>
 
 <!-- 1) GOOGLE TAG MANAGER  ⚙️ troque GTM-XXXXXXX pelo seu ID -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -302,7 +314,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-<!-- ============ HEADER ============ -->
+<!-- ▼▼ BLOCO: HEADER · menu do topo — evite remover · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <header>
   <div class="wrap nav">
     <a href="#" class="brand" aria-label="Método Bellus - Dra. Cindy Proni">
@@ -321,7 +333,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </header>
 
-<!-- ============ HERO ============ -->
+<!-- ▼▼ BLOCO: HERO · abertura (titulo+foto+botoes) — evite remover · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="hero" id="topo">
   <div class="wrap hero-grid">
     <div class="hero-copy">
@@ -354,7 +366,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ TRUST BAR ============ -->
+<!-- ▼▼ BLOCO: TRUST BAR · faixa 10/8/2/100% — pode remover · cada numero=1 linha · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <div class="trust">
   <div class="wrap trust-grid">
     <div><div class="num">10</div><div class="lab">anos de Odontologia</div></div>
@@ -364,7 +376,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </div>
 
-<!-- ============ PARA QUEM É ============ -->
+<!-- ▼▼ BLOCO: PARA QUEM É · 6 cards de profissao — pode remover · cada card=1 linha · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="block" id="imersao">
   <div class="wrap">
     <div class="sec-head">
@@ -383,7 +395,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ CONTEÚDO / MÓDULOS ============ -->
+<!-- ▼▼ BLOCO: CONTEÚDO / MÓDULOS · 2 modulos + dia de vivencia — pode remover · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="block alt" id="conteudo">
   <div class="wrap">
     <div class="sec-head">
@@ -426,7 +438,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ BÔNUS ============ -->
+<!-- ▼▼ BLOCO: BÔNUS · 6 cards de bonus — pode remover · cada card=1 linha · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="block">
   <div class="wrap">
     <div class="sec-head">
@@ -445,7 +457,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ AUTORIDADE ============ -->
+<!-- ▼▼ BLOCO: AUTORIDADE · bio da Dra. Cindy — pode remover · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="block alt" id="autoridade">
   <div class="wrap authority">
     <div class="photo">
@@ -466,7 +478,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ COMO FUNCIONA ============ -->
+<!-- ▼▼ BLOCO: COMO FUNCIONA · 3 passos — pode remover · cada passo=1 linha · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="block">
   <div class="wrap">
     <div class="sec-head">
@@ -481,7 +493,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ DEPOIMENTOS ============ -->
+<!-- ▼▼ BLOCO: DEPOIMENTOS · 3 depoimentos — pode remover · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="block alt">
   <div class="wrap">
     <div class="sec-head">
@@ -509,7 +521,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ FAQ ============ -->
+<!-- ▼▼ BLOCO: FAQ · 6 perguntas — pode remover · cada pergunta=1 linha · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="block" id="faq">
   <div class="wrap">
     <div class="sec-head">
@@ -527,7 +539,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ CTA FINAL ============ -->
+<!-- ▼▼ BLOCO: CTA FINAL · chamada final + botao do popup — pode remover · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <section class="cta-final block" id="aplicar">
   <div class="wrap">
     <span class="eyebrow on-dark">Vagas limitadas por turma</span>
@@ -543,7 +555,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </section>
 
-<!-- ============ FOOTER ============ -->
+<!-- ▼▼ BLOCO: FOOTER · contato/politica/aviso — NAO remover (compliance) · p/ REMOVER o bloco todo, apague deste comentario ate o proximo "BLOCO:" ▼▼ -->
 <footer>
   <div class="wrap">
     <div class="foot-grid">
@@ -575,8 +587,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <div class="foot-legal">
       <a href="politica-de-privacidade.html">Política de Privacidade</a>
       <a href="termos-de-uso.html">Termos de Uso</a>
+      <a href="politica-de-cookies.html">Política de Cookies</a>
+      <a href="#" data-cc="open">Preferências de cookies</a>
       <!-- ⚙️ EDITAR: razão social + CNPJ (recomendado p/ aprovação no Google) -->
-      <span>[RAZÃO SOCIAL LTDA] · CNPJ [54087810000156]</span>
+      <span>[RAZÃO SOCIAL LTDA] · CNPJ [00.000.000/0000-00]</span>
       <span>© 2026 Dra. Cindy Proni · Método Bellus. Todos os direitos reservados.</span>
     </div>
   </div>
@@ -645,12 +659,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       <p>Preencha seus dados — nossa equipe retorna em até 1 dia útil.</p>
     </div>
     <div class="apply-modal__form">
-      <!-- ⚙️ COLE AQUI O EMBED (iframe) DO SEU FORMULÁRIO GHL. Ex.: -->
+      <!-- Formulário (survey) do GHL — id usado pelo form_embed.js p/ ajustar a altura -->
       <iframe
-        src="https://api.leadconnectorhq.com/widget/form/SEU_FORM_ID"
-        title="Formulário de aplicação — Método Bellus"
-        style="width:100%;min-height:560px;border:none;border-radius:12px;background:transparent"
-        loading="lazy"></iframe>
+        src="https://link.mktsalescompany.com.br/widget/survey/PvoQzcvbNuTDBmexf3Ja"
+        id="PvoQzcvbNuTDBmexf3Ja"
+        title="survey"
+        scrolling="no"
+        style="border:none;width:100%;min-height:520px;border-radius:12px;background:transparent"></iframe>
     </div>
     <p class="apply-modal__foot">Curso exclusivo para profissionais da saúde habilitados ·
       <a href="politica-de-privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>
@@ -658,7 +673,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   </div>
 </div>
 <!-- Script do GHL para o formulário funcionar/redimensionar dentro do iframe -->
-<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+<script src="https://link.mktsalescompany.com.br/js/form_embed.js"></script>
 
 <script>
 /* Abre/fecha o popup de aplicação */
@@ -691,6 +706,100 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   });
   document.addEventListener('keydown', function(e){
     if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+})();
+</script>
+
+<!-- ▼▼ BLOCO: COOKIES (LGPD) · banner de consentimento — NÃO remover (compliance) ▼▼ -->
+<style>
+  .cc-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:130;max-width:920px;margin:0 auto;
+    background:var(--cream);border:1px solid rgba(224,188,140,.5);border-radius:16px;
+    box-shadow:0 20px 60px rgba(20,14,9,.35);padding:20px 22px;display:flex;gap:18px;
+    align-items:center;flex-wrap:wrap;justify-content:space-between;font-family:'Montserrat',sans-serif}
+  .cc-banner[hidden]{display:none}
+  .cc-text{flex:1;min-width:240px}
+  .cc-text strong{font-size:15px;color:var(--ink);display:block;margin-bottom:4px}
+  .cc-text p{font-size:12.5px;color:var(--muted);line-height:1.5;margin:0}
+  .cc-text a{color:var(--gold-deep);text-decoration:underline}
+  .cc-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .cc-btn{font-family:inherit;font-weight:600;font-size:13px;padding:11px 18px;border-radius:40px;cursor:pointer;border:1.5px solid transparent;white-space:nowrap}
+  .cc-solid{background:var(--gold-deep);color:#2C241D}
+  .cc-ghost{background:transparent;color:var(--brown);border-color:rgba(53,42,34,.25)}
+  .cc-ghost:hover{border-color:var(--gold-deep)}
+  .cc-modal{position:fixed;inset:0;z-index:131;display:flex;align-items:center;justify-content:center;padding:20px}
+  .cc-modal[hidden]{display:none}
+  .cc-modal__backdrop{position:absolute;inset:0;background:rgba(28,20,13,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .cc-modal__card{position:relative;background:var(--cream);border-radius:18px;max-width:440px;width:100%;padding:28px 26px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+  .cc-modal__card h3{font-family:'Playfair Display',serif;font-size:22px;color:var(--ink);margin-bottom:6px}
+  .cc-modal__card>p{font-size:13px;color:var(--muted);margin-bottom:16px}
+  .cc-opt{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:13px 0;border-top:1px solid #ECE0D0}
+  .cc-opt span{font-size:13px;color:var(--ink)}
+  .cc-opt small{color:var(--muted);font-weight:400;font-size:11.5px}
+  .cc-opt input{width:20px;height:20px;accent-color:var(--gold-deep);margin-top:2px;flex:0 0 20px}
+  .cc-modal__actions{display:flex;gap:10px;justify-content:flex-end;margin-top:20px;flex-wrap:wrap}
+  @media(max-width:560px){ .cc-banner{padding:16px}.cc-actions{width:100%}.cc-btn{flex:1} }
+</style>
+
+<div class="cc-banner" id="ccBanner" role="dialog" aria-label="Aviso de cookies" hidden>
+  <div class="cc-text">
+    <strong>Nós usamos cookies 🍪</strong>
+    <p>Usamos cookies para melhorar sua experiência e medir nossos anúncios. Você pode aceitar todos, recusar ou escolher. Veja a <a href="politica-de-cookies.html" target="_blank" rel="noopener">Política de Cookies</a>.</p>
+  </div>
+  <div class="cc-actions">
+    <button class="cc-btn cc-ghost" data-cc="config">Configurar preferências</button>
+    <button class="cc-btn cc-ghost" data-cc="reject">Recusar</button>
+    <button class="cc-btn cc-solid" data-cc="accept">Aceitar todos</button>
+  </div>
+</div>
+
+<div class="cc-modal" id="ccModal" role="dialog" aria-modal="true" aria-label="Preferências de cookies" hidden>
+  <div class="cc-modal__backdrop" data-cc="close"></div>
+  <div class="cc-modal__card">
+    <h3>Preferências de cookies</h3>
+    <p>Escolha quais cookies aceitar. Os necessários ficam sempre ativos.</p>
+    <label class="cc-opt"><span><strong>Necessários</strong><br><small>Essenciais para o site funcionar. Sempre ativos.</small></span><input type="checkbox" checked disabled></label>
+    <label class="cc-opt"><span><strong>Análise</strong><br><small>Entender o uso da página (Google Analytics).</small></span><input type="checkbox" id="ccAnalytics"></label>
+    <label class="cc-opt"><span><strong>Marketing</strong><br><small>Medir e personalizar anúncios (Meta, Google Ads).</small></span><input type="checkbox" id="ccMarketing"></label>
+    <div class="cc-modal__actions">
+      <button class="cc-btn cc-ghost" data-cc="reject">Recusar tudo</button>
+      <button class="cc-btn cc-solid" data-cc="save">Salvar preferências</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* Consentimento de cookies (LGPD) — controla DE VERDADE o rastreamento via Consent Mode v2 + Meta */
+(function(){
+  var KEY='bellus_consent';
+  var banner=document.getElementById('ccBanner');
+  var modal=document.getElementById('ccModal');
+  function stored(){ try{ return JSON.parse(localStorage.getItem(KEY)); }catch(e){ return null; } }
+  function apply(analytics, marketing){
+    if(typeof gtag==='function'){
+      gtag('consent','update',{
+        analytics_storage: analytics?'granted':'denied',
+        ad_storage: marketing?'granted':'denied',
+        ad_user_data: marketing?'granted':'denied',
+        ad_personalization: marketing?'granted':'denied'
+      });
+    }
+    if(typeof fbq==='function'){ fbq('consent', marketing?'grant':'revoke'); }
+    window.dataLayer=window.dataLayer||[];
+    window.dataLayer.push({event:'cookie_consent_update', analytics_consent:!!analytics, marketing_consent:!!marketing});
+  }
+  function save(a,m){ try{ localStorage.setItem(KEY, JSON.stringify({a:!!a,m:!!m,t:Date.now()})); }catch(e){} apply(a,m); banner.hidden=true; modal.hidden=true; }
+  function openModal(){ var s=stored(); document.getElementById('ccAnalytics').checked = s? !!s.a : true; document.getElementById('ccMarketing').checked = s? !!s.m : true; modal.hidden=false; }
+  var s=stored();
+  if(s){ apply(!!s.a, !!s.m); } else { banner.hidden=false; }
+  document.addEventListener('click', function(e){
+    var t=e.target.closest('[data-cc]'); if(!t) return;
+    if(t.tagName==='A') e.preventDefault();
+    var act=t.getAttribute('data-cc');
+    if(act==='accept') save(true,true);
+    else if(act==='reject') save(false,false);
+    else if(act==='config'||act==='open') openModal();
+    else if(act==='save') save(document.getElementById('ccAnalytics').checked, document.getElementById('ccMarketing').checked);
+    else if(act==='close') modal.hidden=true;
   });
 })();
 </script>
